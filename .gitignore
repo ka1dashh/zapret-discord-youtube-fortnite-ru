@@ -1,0 +1,11 @@
+runtime/
+stage-*/
+old-*/
+*.zip
+*.log
+*.exe
+*.dll
+*.sys
+*.bin
+.env
+
