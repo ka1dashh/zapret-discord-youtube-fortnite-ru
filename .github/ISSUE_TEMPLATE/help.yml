@@ -1,0 +1,38 @@
+name: Вопрос или ошибка
+description: Помощь с установкой, запуском и подключением
+title: "[Помощь] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Обращение увидят все. Уберите из текста и снимков экрана адреса, имена пользователей и личную переписку. Не прикладывайте полные журналы, пароли и коды.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Где нужна помощь?
+      options:
+        - Установка и проверка файлов
+        - Discord
+        - YouTube
+        - Fortnite
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что произошло или что хотите узнать?
+      placeholder: "Например, профиль 4 запускается, но при входе в матч появляется ошибка № 5."
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Windows, версия лаунчера и номер профиля
+      placeholder: "Windows 11, 0.1.0-beta.1, профиль 4"
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Что показала проверка из пункта 2?
+      description: Достаточно сообщения об ошибке без личных данных.
+

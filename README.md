@@ -2,6 +2,18 @@
 
 **0.1.0-beta.1 · Windows 10/11 x64 · Меню на русском**
 
+[**Скачать для Windows x64**](https://github.com/ka1dashh/zapret-discord-youtube-fortnite-ru/releases/download/v0.1.0-beta.1/Zapret-RU-0.1.0-beta.1.zip) · [Все выпуски](https://github.com/ka1dashh/zapret-discord-youtube-fortnite-ru/releases) · [Задать вопрос](https://github.com/ka1dashh/zapret-discord-youtube-fortnite-ru/issues/new?template=help.yml)
+
+**Если нужна только Fortnite**, пройдите установку и проверку из раздела «Первый запуск». Затем в главном меню нажмите **3**, в списке профилей — **4**. Для всех трёх сервисов выберите **3 → 7**. WinRAR не требуется.
+
+## Вопросы и обратная связь
+
+Проект ведёт [@ka1dashh](https://github.com/ka1dashh).
+
+[Откройте форму на GitHub](https://github.com/ka1dashh/zapret-discord-youtube-fortnite-ru/issues/new?template=help.yml) или [посмотрите предыдущие обращения](https://github.com/ka1dashh/zapret-discord-youtube-fortnite-ru/issues). Укажите версию Windows, номер профиля и что произошло. Если есть сообщение об ошибке, скопируйте только нужные строки без личных данных. Обращения на GitHub публичные.
+
+## Возможности
+
 Выберите один сервис или сочетание из трёх. Программа проверяет целостность компонентов перед запуском и называет недостающие файлы. Установка в отдельную папку, без добавления в автозагрузку.
 
 Независимый проект на базе [Flowseal 2.0.0](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/2.0.0) и [zapret2](https://github.com/bol-van/zapret2). Проект не связан с Discord, Google или Epic Games.
